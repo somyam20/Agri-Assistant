@@ -1,6 +1,5 @@
-# Capstone
-HRMS Application for Capstone
-# HR Assistant System (FastAPI + Gemini + Milvus + LangGraph)
+ Application for Capstone
+# Agriculture Assistant System (FastAPI + Gemini + Milvus + LangGraph)
 
 AI-powered HR knowledge system with:
 
@@ -99,7 +98,7 @@ Copy code
 |----------|---------|
 | `/auth/*` | Public |
 | `/admin/*` | Admin only |
-| `/employee/*` | Employee or Admin |
+| `/employee/*` | User |
 
 Admins must be manually created or promoted.
 
@@ -110,7 +109,7 @@ Admins must be manually created or promoted.
 Create `.env`:
 
 SECRET_KEY=your-secret
-DATABASE_URL=sqlite:///./hr_system.db
+DATABASE_URL=sqlite:///./agri_system.db
 
 GEMINI_API_KEY=your_key_here
 
